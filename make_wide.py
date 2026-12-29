@@ -4,7 +4,7 @@ Reads the show list from the AIOMetadata row given in the CATALOG_URL secret.
 Without the secret it uses the saved list in shows-wide/shows.json.
 """
 import colorsys, io, json, os, re, sys, urllib.request
-from PIL import Image, ImageStat
+from PIL import Image, ImageDraw, ImageFont, ImageStat
 
 OUT, W, H = "shows-wide", 960, 540
 VERSION = 1  # raise to rebuild every tile
@@ -77,6 +77,13 @@ def tile(show):
         if ImageStat.Stat(logo.convert("L"), alpha).mean[0] < 60:  # black logo on a dark tint
             logo = Image.merge("RGBA", (*[Image.new("L", logo.size, 255)] * 3, alpha))
         photo.paste(logo, ((W - logo.width) // 2, H - round(H * .08) - logo.height), logo)
+    else:  # no logo exists: write the name instead
+        name = re.sub(r" \(\d{4}\)$", "", show["name"])
+        size = 92
+        while size > 30 and ImageFont.load_default(size).getlength(name) > W * .8:
+            size -= 4
+        ImageDraw.Draw(photo).text((W // 2, round(H * .92)), name, fill="white",
+                                   font=ImageFont.load_default(size), anchor="md")
     return photo
 
 
@@ -88,7 +95,7 @@ def main():
         made = {}
     shows, failed = load_shows(), 0
     for s in shows:
-        key, path = f"{VERSION}|{s['background']}|{s['logo']}", f"{OUT}/{s['id']}.jpg"
+        key, path = f"{VERSION}|{s['background']}|{s['logo'] or 'text'}", f"{OUT}/{s['id']}.jpg"
         if made.get(s["id"]) == key and os.path.exists(path):
             continue
         try:
