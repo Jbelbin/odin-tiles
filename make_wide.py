@@ -30,7 +30,13 @@ def load_shows():
         print("No CATALOG_URL secret: using the saved list")
         return saved
     try:
-        metas = json.loads(get(url))["metas"]
+        metas = []
+        for _ in range(5):  # the server sends 20 at a time
+            page = url if not metas else re.sub(r"\.json$", f"/skip={len(metas)}.json", url)
+            found = json.loads(get(page))["metas"]
+            metas += found
+            if len(found) < 20:
+                break
     except Exception as e:  # never print the address
         sys.exit(f"Could not read the show list ({type(e).__name__} {getattr(e, 'code', '')})")
     shows = [{"id": m.get("imdb_id") or m["id"], "name": m["name"],
@@ -45,7 +51,7 @@ def tint(photo):
     """A dark version of the colour along the bottom of the photo."""
     r, g, b = ImageStat.Stat(photo.crop((0, H * 6 // 10, W, H))).mean
     h, l, s = colorsys.rgb_to_hls(r / 255, g / 255, b / 255)
-    rgb = colorsys.hls_to_rgb(h, min(max(l, .13), .25), min(max(s, .2), .55))
+    rgb = colorsys.hls_to_rgb(h, min(max(l, .13), .25), min(max(s, .2 if s > .06 else s), .55))
     return tuple(round(c * 255) for c in rgb)
 
 
