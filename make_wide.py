@@ -7,7 +7,7 @@ import colorsys, io, json, os, re, sys, urllib.request
 from PIL import Image, ImageDraw, ImageFont, ImageStat
 
 OUT, W, H = "shows-wide", 960, 540
-VERSION = 1  # raise to rebuild every tile
+VERSION = 2  # raise to rebuild every tile
 UA = {"User-Agent": "Mozilla/5.0 (odin-tiles)"}
 ART = re.compile(r"^https://(artworks\.thetvdb\.com|image\.tmdb\.org|assets\.fanart\.tv)/")
 
@@ -65,24 +65,24 @@ def tile(show):
     ramp = Image.new("L", (1, H))
     for row in range(H):
         up = 1 - row / (H - 1)
-        a = .96 - (.18 * up / .24) if up < .24 else max(0, .78 * (1 - (up - .24) / .38))
+        a = .96 - (.18 * up / .34) if up < .34 else max(0, .78 * (1 - (up - .34) / .36))
         ramp.putpixel((0, row), round(a * 255))
     photo.paste(Image.new("RGB", (W, H), colour), (0, 0), ramp.resize((W, H)))
     if show["logo"]:
         logo = Image.open(io.BytesIO(get(show["logo"]))).convert("RGBA")
         logo = logo.crop(logo.getchannel("A").getbbox())
-        k = min(W * .56 / logo.width, H * .30 / logo.height)
+        k = min(W * .56 / logo.width, H * .28 / logo.height)
         logo = logo.resize((max(1, round(logo.width * k)), max(1, round(logo.height * k))), Image.LANCZOS)
         alpha = logo.getchannel("A")
         if ImageStat.Stat(logo.convert("L"), alpha).mean[0] < 60:  # black logo on a dark tint
             logo = Image.merge("RGBA", (*[Image.new("L", logo.size, 255)] * 3, alpha))
-        photo.paste(logo, ((W - logo.width) // 2, H - round(H * .08) - logo.height), logo)
+        photo.paste(logo, ((W - logo.width) // 2, H - round(H * .24) - logo.height), logo)
     else:  # no logo exists: write the name instead
         name = re.sub(r" \(\d{4}\)$", "", show["name"])
         size = 92
         while size > 30 and ImageFont.load_default(size).getlength(name) > W * .8:
             size -= 4
-        ImageDraw.Draw(photo).text((W // 2, round(H * .92)), name, fill="white",
+        ImageDraw.Draw(photo).text((W // 2, round(H * .77)), name, fill="white",
                                    font=ImageFont.load_default(size), anchor="md")
     return photo
 
