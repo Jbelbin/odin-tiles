@@ -102,6 +102,12 @@
   "logo": "https://artworks.thetvdb.com/banners/v4/series/367506/clearlogo/61e9c86741d69.png"
  },
  {
+  "id": "tt31938062",
+  "name": "The Pitt",
+  "background": "https://artworks.thetvdb.com/banners/v4/series/448176/backgrounds/675c4f787cfc4.jpg",
+  "logo": "https://artworks.thetvdb.com/banners/v4/series/448176/clearlogo/675d049994d06.png"
+ },
+ {
   "id": "tt31038430",
   "name": "The Hunting Wives",
   "background": "https://artworks.thetvdb.com/banners/v4/series/440472/backgrounds/687aea15c6a81.jpg",
@@ -204,10 +210,22 @@
   "logo": ""
  },
  {
+  "id": "tt31289994",
+  "name": "The Lowdown (2025)",
+  "background": "https://artworks.thetvdb.com/banners/v4/series/450085/backgrounds/68d6daf4abc16.jpg",
+  "logo": "https://artworks.thetvdb.com/banners/v4/series/450085/clearlogo/6955643f6499f.png"
+ },
+ {
   "id": "tt13111078",
   "name": "Lioness",
   "background": "https://artworks.thetvdb.com/banners/v4/series/388589/backgrounds/64c8541ac5ac8.jpg",
   "logo": "https://artworks.thetvdb.com/banners/v4/series/388589/clearlogo/6757b3f26ba6d.png"
+ },
+ {
+  "id": "tt13406094",
+  "name": "The White Lotus",
+  "background": "https://artworks.thetvdb.com/banners/v4/series/390430/backgrounds/60db33aea89eb.jpg",
+  "logo": "https://artworks.thetvdb.com/banners/v4/series/390430/clearlogo/611d49a409e83.png"
  },
  {
   "id": "tt23112594",
@@ -220,6 +238,24 @@
   "name": "Loki",
   "background": "https://artworks.thetvdb.com/banners/v4/series/362472/backgrounds/60ef04b425466.jpg",
   "logo": "https://artworks.thetvdb.com/banners/v4/series/362472/clearlogo/611bc9f935fa4.png"
+ },
+ {
+  "id": "tt13210838",
+  "name": "The Gentlemen",
+  "background": "https://artworks.thetvdb.com/banners/v4/series/426845/backgrounds/65e9fc0e98972.jpg",
+  "logo": "https://artworks.thetvdb.com/banners/v4/series/426845/clearlogo/65622e92ad164.png"
+ },
+ {
+  "id": "tt11198330",
+  "name": "House of the Dragon",
+  "background": "https://artworks.thetvdb.com/banners/v4/series/371572/backgrounds/62d27eb474e3c.jpg",
+  "logo": "https://artworks.thetvdb.com/banners/v4/series/371572/clearlogo/615defff583a8.png"
+ },
+ {
+  "id": "tt14186672",
+  "name": "Landman",
+  "background": "https://artworks.thetvdb.com/banners/v4/series/397424/backgrounds/67845c7627f67.jpg",
+  "logo": "https://artworks.thetvdb.com/banners/v4/series/397424/clearlogo/672099f97a3c2.png"
  },
  {
   "id": "tt10466872",
@@ -252,51 +288,15 @@
   "logo": "https://artworks.thetvdb.com/banners/v4/series/356992/clearlogo/63bc185f57714.png"
  },
  {
+  "id": "tt0108778",
+  "name": "Friends",
+  "background": "https://artworks.thetvdb.com/banners/fanart/original/79168-6.jpg",
+  "logo": "https://artworks.thetvdb.com/banners/v4/series/79168/clearlogo/611b51105bdc8.png"
+ },
+ {
   "id": "tt0364845",
   "name": "NCIS",
   "background": "https://artworks.thetvdb.com/banners/fanart/original/72108-4.jpg",
   "logo": "https://artworks.thetvdb.com/banners/v4/series/72108/clearlogo/611b4f6f6e088.png"
- },
- {
-  "id": "tt0203259",
-  "name": "Law & Order: Special Victims Unit",
-  "background": "https://artworks.thetvdb.com/banners/fanart/original/75692-2.jpg",
-  "logo": "https://artworks.thetvdb.com/banners/v4/series/75692/clearlogo/611b653bcac76.png"
- },
- {
-  "id": "tt11540908",
-  "name": "Carrie",
-  "background": "https://artworks.thetvdb.com/banners/v4/series/455755/backgrounds/6aa184a9287d9.jpg",
-  "logo": "https://artworks.thetvdb.com/banners/v4/series/455755/clearlogo/6ac681ec0e5a8.png"
- },
- {
-  "id": "tt0413573",
-  "name": "Grey's Anatomy",
-  "background": "https://artworks.thetvdb.com/banners/fanart/original/73762-44.jpg",
-  "logo": "https://artworks.thetvdb.com/banners/v4/series/73762/clearlogo/611b5155c41d8.png"
- },
- {
-  "id": "tt36843594",
-  "name": "DIG (2026)",
-  "background": "https://artworks.thetvdb.com/banners/v4/series/463422/backgrounds/6b0615f032788.jpg",
-  "logo": ""
- },
- {
-  "id": "tt33546863",
-  "name": "Off Campus",
-  "background": "https://artworks.thetvdb.com/banners/v4/series/455086/backgrounds/69ee1961753ea.jpg",
-  "logo": "https://artworks.thetvdb.com/banners/v4/series/455086/clearlogo/69e3d7da57e09.png"
- },
- {
-  "id": "tt11379026",
-  "name": "Ghosts (US)",
-  "background": "https://artworks.thetvdb.com/banners/v4/series/400267/backgrounds/63debf7ee99c4.jpg",
-  "logo": "https://artworks.thetvdb.com/banners/v4/series/400267/clearlogo/6147605947d66.png"
- },
- {
-  "id": "tt0452046",
-  "name": "Criminal Minds",
-  "background": "https://artworks.thetvdb.com/banners/fanart/original/75710-16.jpg",
-  "logo": "https://artworks.thetvdb.com/banners/v4/series/75710/clearlogo/611b51fd85c1d.png"
  }
 ]
