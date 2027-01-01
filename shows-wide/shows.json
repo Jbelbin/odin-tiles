@@ -240,12 +240,6 @@
   "logo": "https://artworks.thetvdb.com/banners/v4/series/362472/clearlogo/611bc9f935fa4.png"
  },
  {
-  "id": "tt13210838",
-  "name": "The Gentlemen",
-  "background": "https://artworks.thetvdb.com/banners/v4/series/426845/backgrounds/65e9fc0e98972.jpg",
-  "logo": "https://artworks.thetvdb.com/banners/v4/series/426845/clearlogo/65622e92ad164.png"
- },
- {
   "id": "tt11198330",
   "name": "House of the Dragon",
   "background": "https://artworks.thetvdb.com/banners/v4/series/371572/backgrounds/62d27eb474e3c.jpg",
@@ -298,5 +292,11 @@
   "name": "NCIS",
   "background": "https://artworks.thetvdb.com/banners/fanart/original/72108-4.jpg",
   "logo": "https://artworks.thetvdb.com/banners/v4/series/72108/clearlogo/611b4f6f6e088.png"
+ },
+ {
+  "id": "tt11540908",
+  "name": "Carrie",
+  "background": "https://artworks.thetvdb.com/banners/v4/series/455755/backgrounds/6aa184a9287d9.jpg",
+  "logo": "https://artworks.thetvdb.com/banners/v4/series/455755/clearlogo/6ac681ec0e5a8.png"
  }
 ]
